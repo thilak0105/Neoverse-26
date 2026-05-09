@@ -1,6 +1,6 @@
 <div align="center">
 
-# Navigator
+# Navigator 
 
 **The open-source AI coworker that lives on your desktop.**
 
